@@ -1,0 +1,30 @@
+{
+  "title": "NDOS: a framework for organising wet-lab and animal neuroscience data",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache2.0",
+  "creators": [
+    {
+      "name": "Alikarami, Elnaz"
+    }
+  ],
+  "keywords": [
+    "neuroscience",
+    "electrophysiology",
+    "research data management",
+    "provenance",
+    "FAIR",
+    "research software",
+    "BIDS",
+    "NWB"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://elnazkarami.github.io/N-DOS/",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "description": "<p><strong>Most animal-lab data was never organised to any standard.</strong> It accumulates across drives, students and years, and by the time anyone needs to find something again, the person who knew what the folder names meant has moved on.</p>\n\n<p>NDOS is a toolkit for recovering, describing and querying exactly that kind of data: pre-publication wet-lab and animal neuroscience data that no standard was ever applied to. It reads storage as it already is, without modifying it, and labels every inference it makes as an inference.</p>\n\n<p><strong>Try it on your own data in two commands:</strong></p>\n\n<p><code>pip install ndos</code><br><code>ndos report /path/to/your/data</code></p>\n\n<p>That second command is read-only. It writes nothing and changes nothing on the drive you point it at, so there is no copy to make first.</p>\n\n<p><strong>Documentation and specification:</strong> <a href=\"https://elnazkarami.github.io/N-DOS/\">elnazkarami.github.io/N-DOS</a><br>\n<strong>Source code and issue tracker:</strong> <a href=\"https://github.com/Elnazkarami/N-DOS\">github.com/Elnazkarami/N-DOS</a><br>\n<strong>Why it exists:</strong> <a href=\"https://elnazkarami.github.io/N-DOS/why.html\">elnazkarami.github.io/N-DOS/why.html</a></p>\n\n<p><strong>What it does</strong></p>\n\n<ul>\n<li>Inventories storage without modifying it, and reads inside archives without extracting them.</li>\n<li>Proposes a directory structure, labelling every guess as a guess so a person can correct it rather than inherit it.</li>\n<li>Captures metadata through the spreadsheets labs already keep, instead of asking anyone to learn a new interface.</li>\n<li>Answers cohort queries with the evidence behind every match, including an explicit <em>cannot be ruled out</em> result — so an animal with incomplete records is flagged for a human rather than silently dropped from an analysis.</li>\n<li>Records provenance from a published figure back to the raw data it came from.</li>\n<li>Hands off to BIDS and NWB workflows rather than competing with them.</li>\n</ul>\n\n<p><strong>What it is not.</strong> NDOS does not convert your file formats, does not require a database or a server, and does not upload anything anywhere. It includes a directory specification a project can be checked against, but that specification is one component rather than the whole system.</p>\n\n<p>Apache 2.0. Python 3.9 or newer with <strong>no runtime dependencies</strong> — it installs on a locked-down acquisition or analysis machine without pulling in a scientific Python stack.</p>"
+}
