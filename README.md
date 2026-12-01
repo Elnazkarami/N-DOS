@@ -973,6 +973,7 @@ additionally validates generated manifests against the published schema.
 | `SPECIFICATION.md` | **The standard itself** |
 | `schemas/` | Versioned JSON Schema contracts |
 | `tests/` | Test suite and synthetic fixtures |
+| `.zenodo.json` | What the Zenodo record says at each release — held to `CITATION.cff` by the tests |
 | `LEGACY.md` | Where the superseded prototypes went, and why |
 
 Scripts that predate NDOS Core are no longer in this branch: they move data
@@ -1014,6 +1015,12 @@ which is what a methods section should do — use the one for that release;
 and 0.1.0 is [10.5281/zenodo.23167366](https://doi.org/10.5281/zenodo.23167366).
 `CITATION.cff` carries every released version, so GitHub's "Cite this
 repository" button is accurate too.
+
+`.zenodo.json` is what Zenodo reads when a release is archived. It replaces the
+metadata Zenodo would otherwise infer rather than adding to it, so a field left
+out of that file is dropped rather than defaulted — which is why the tests hold
+its title, author, licence and keywords to `CITATION.cff` instead of trusting
+two files to be edited together.
 
 ---
 
